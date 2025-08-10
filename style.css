@@ -1,3 +1,11 @@
-p {
-    color: red;
+body {
+    margin: 0;
+}
+.header {
+    text-transform: uppercase;
+    text-align: center;
+    background-color: rgb(244, 217, 155);
+    height: 20vh;
+    width: 100vw;
+    position: fixed;
 }
