@@ -4,7 +4,7 @@ body {
 .header {
     text-transform: uppercase;
     text-align: center;
-    background-color: rgb(244, 217, 155);
+    background-color: rgb(180, 244, 155);
     height: 20vh;
     width: 100vw;
     position: fixed;
