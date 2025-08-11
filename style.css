@@ -1,11 +1,40 @@
 body {
     margin: 0;
+    font-family: sans-serif
 }
 .header {
     text-transform: uppercase;
     text-align: center;
-    background-color: rgb(180, 244, 155);
+    background-color: rgb(236, 208, 233);
     height: 20vh;
-    width: 100vw;
+    width: 100%;
     position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    padding-top: 20vh;
+    padding-bottom: 0;
+    background-color: rgb(230, 230, 230);
+    margin: 0;
+}
+
+.footer {
+    margin: 0;
+    background-color: rgb(255, 211, 130);
+    height: 10vh;
+    width: 100%;
+    bottom: 0;
+}
+
+#leftfooter {
+    text-align: left;
+    vertical-align: text-top;
+}
+
+#rightfooter {
+    text-align: right;
+    vertical-align: text-bottom;
 }
